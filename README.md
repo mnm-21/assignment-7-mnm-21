@@ -18,7 +18,6 @@ The notebook also includes a brief demonstration of a model with **AUC < 0.5** a
 - `.gitignore` — Ignores checkpoints, venv, caches, and the zipped dataset
 - `README.md` — This file
 
-> Note: The zipped dataset file `statlog+landsat+satellite.zip` is intentionally ignored by Git (see `.gitignore`).
 
 ---
 
